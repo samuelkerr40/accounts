@@ -1,9 +1,7 @@
 ---
-title: IT / Cyber Security Notes
+title: IT / Cyber Security Accounts
 ---
 
-# IT and Cyber Security Accounts
-
-Writeups, essays and documentation.
+**Writeups, essays and documentation.**
 
 
