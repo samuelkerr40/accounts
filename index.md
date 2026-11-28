@@ -1,9 +1,11 @@
 ---
+<<<<<<< HEAD
 title: IT / Cyber Security Docs
+=======
+title: IT / Cyber Security Accounts
+>>>>>>> 3ad52e375fc6269b57585f223d5de770dd9d9351
 ---
 
-# IT and Cyber Security Notes
-
-Writeups, essays and documentation.
+**Writeups, essays and documentation.**
 
 
