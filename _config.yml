@@ -1,3 +1,18 @@
-title: IT and Cybersecurity Notes
-description: Writeups
-theme: minima
+title: IT and Cybersecurity Accounts
+description: Essays, writeups and documentation from my security learning
+url: "https://samuelkerr40.github.io"
+baseurl: "/accounts"
+
+remote_theme: just-the-docs/just-the-docs
+color_scheme: dark
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "GitHub profile":
+    - "https://github.com/samuelkerr40"
+
+footer_content: "For educational use and authorised testing only."

@@ -1,5 +1,5 @@
 ---
-title: IT / Cyber Security Notes
+title: IT / Cyber Security Docs
 ---
 
 # IT and Cyber Security Notes
