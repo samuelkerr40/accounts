@@ -2,8 +2,6 @@
 layout: default
 ---
 
-# Pointer Overflow CTF
-
 First CTF. Three challenges completed in total.
 
 > - Letters Never Sent
@@ -16,7 +14,7 @@ The objective of this game is to use the information provided to you to decode t
 
 This particular challenge is quite simple; it is meant to develop pattern recognition and subtext skills in the player.
 
-#### Process
+### Process
 
 ![Letter Never Sent](./images/poctf1.png)
 
@@ -24,18 +22,18 @@ You are at first given this letter which contains a few hints. The recipient is 
 
 Skipping over the rest of the writing, you will see that the following words are coloured and starred:
 
-> Dove
-> Anchor
-> Rose
-> Key
-> Elder
-> Nautilas
+> Dove |
+> Anchor |
+> Rose |
+> Key |
+> Elder |
+> Nautilas |
 
 Returning to the letter, the sender mentions his interest in the occult. Applying this to the list above, you may recognise that the initial letter on each word is combined to spell: 'DARKER' which, for this level is the key to the Beaufort cipher.
 
 You can either use online tools, or decipher the provided message by hand (lengthy) to complete the level.
 
-#### Mistakes
+### Mistakes
 
 Don't rely too much on the actual message to try and work out the key (i.e. researching 'occultist ciphers', 'common ciphers used in 1887').
 
@@ -48,9 +46,9 @@ Take no notice of the other words in the margin and do not try to count their fr
 
 The objective of this level is to search the metadata in the raw image for a token linked to Elena's disappearance.  
 
-The purpose here is to cultivate the correct command line skills for an investigation, which as you will see is mainly filtering specific information from a large dataset.
+The purpose here is to cultivate the correct command line skills for an investigation, which in this case, is mainly filtering from a large string.
 
-#### Process
+### Process
 
 If you are new to EXIF metadata, Canon provides a good explanation:
 
@@ -64,7 +62,7 @@ Thankfully, we have been provided with a precise date. By piping the output of t
 cat disk.raw | grep '2026:06:05'
 ```
 
-#### Mistakes
+### Mistakes
 
 Using an image processor such as rawtherapee to try and render `disk.raw`. All you will require is metadata. 
 
@@ -78,7 +76,7 @@ The aim of this level is to use assembly instructions to increment the level cou
 
 This level is designed to practice your assembly language skills for exploitation.
 
-#### Process
+### Process
 
 The `isa.md` file specifically states:
 
@@ -100,7 +98,7 @@ Considering the maximum level you can reach without causing an overflow is 33: c
 
 Once you are authorised using your token, you are then prompted to enter an assembly script that will achieve this using only the operands listed in `isa.md`.
 
-#### Mistakes
+### Mistakes
 
 A subroutine call will increment the level by one. Do not try to recursively `PUSH` the same number onto the stack as it will cause an error.
 
