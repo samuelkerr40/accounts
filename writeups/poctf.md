@@ -1,6 +1,5 @@
 ---
 layout: default
-title: First CTF
 ---
 
 # Pointer Overflow CTF
