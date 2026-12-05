@@ -18,7 +18,7 @@ This particular challenge is quite simple; it is meant to develop pattern recogn
 
 #### Process
 
-![[./images/poctf1.png]]
+![Letter Never Sent](./images/poctf1.png)
 
 You are at first given this letter which contains a few hints. The recipient is named **Admiral Sir Francis Beaufort, K.C.B.**. Typing this into Google you will find that Beaufort was a Royal Navy Hydrographer who developed his own cryptography formula. This is our first step to decoding the cipher-text.
 
