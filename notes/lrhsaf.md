@@ -197,8 +197,6 @@ The first character shows the file type:
 
 ## 4. The File System
 
-*(Add a diagram of the file system hierarchy here.)*
-
 | Directory | Purpose |
 | --- | --- |
 | `/` | The root directory, where everything is contained |
