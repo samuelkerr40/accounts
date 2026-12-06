@@ -9,5 +9,5 @@ permalink: /notes/
 
 Summaries of various interesting topics.
 
-[Linux Red Hat System Administration Fundamentals](lrhsaf.html)
+[Linux Red Hat System Administration Fundamentals](lrhsaf.md)
 
