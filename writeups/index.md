@@ -9,4 +9,5 @@ permalink: /writeups/
 
 Methodology from challenges and competitions.
 
-- [Pointer Overflow CTF](poctf.html)
+- [Pointer Overflow CTF](poctf.md)
+- [OverTheWire Bandit (0 --> 21)](otwb.md)
