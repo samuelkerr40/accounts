@@ -7,7 +7,7 @@ permalink: /notes/
 
 # Notes
 
-Summaries on various topics.
+Summaries of various interesting topics.
 
 [Linux Red Hat System Administration Fundamentals](lrhsaf.html)
 
