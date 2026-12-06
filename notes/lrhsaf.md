@@ -1,11 +1,10 @@
 ---
-title: Linux (Red Hat) System Administration Fundamentals
 layout: default
 ---
 
 # Linux (Red Hat) System Administration Fundamentals
 
-Personal study notes covering the fundamentals of Red Hat Enterprise Linux (RHEL) administration.
+Study notes covering the fundamentals of Red Hat Enterprise Linux (RHEL) administration.
 
 **Contents**
 
